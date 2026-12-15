@@ -2,9 +2,9 @@
 self.GAME_SOURCE_PINS = Object.freeze({
     "Xnogsis/Prestige-Tree": "cec9198c8ce9a5c6d107179871cbe84fab92ae0d",
     "Xnogsis/Biotomata-Game": "30c7507d0c0cfa7501c7c21e0a5df95b3075f5d8",
-    "Xnogsis/html": "e92c69e89148a7843b0e364e94c962e7f91ca17a",
+    "Xnogsis/html": "a70e5f798683c42c4fb03bd776850774faccc5f9",
     "Xnogsis/ugs-singlefile": "6625addc037b2dcfa0086ffaeb314fd3c90c342f",
     "Xnogsis/html55-new": "027caff276d9a8a75f561a915deffc8a36f755b5",
-    "Xnogsis/covers": "3d60f4b22c4953e5ba920b1816671b47af3d1ac6",
-    "Xnogsis/assets": "ae91f3e54438f64a97aea7f151ed90ffb675ca91"
+    "Xnogsis/covers": "6f0884899f5753808a526083b2434e1bdbfbcafa",
+    "Xnogsis/assets": "e9aeed1fb9c4537e27211ed9179bc8d14917904c"
 });
